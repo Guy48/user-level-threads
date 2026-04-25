@@ -1,0 +1,32 @@
+# Build artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
+Testing/
+
+# Static / object files
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Generated binaries
+bin/
+lib/
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Misc
+compile_commands.json
+.DS_Store
